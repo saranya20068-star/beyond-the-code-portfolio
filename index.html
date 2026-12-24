@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Personal portfolio of Saranya, an IT student at Alliance University exploring web development, software engineering, and cloud computing." />
+  <meta name="theme-color" content="#14251D" />
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23D5FF55'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-weight='700' font-size='44' fill='%2314251D'%3ES%3C/text%3E%3C/svg%3E" />
+  <title>BEYOND THE CODE — SARANYA</title>
+
+  <!-- Google Fonts: DM Sans & Playfair Display -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800;1,9..40,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600;1,700&display=swap"
+    rel="stylesheet" />
+
+  <script>
+    // Enable progressive reveal animations only when JavaScript runs
+    document.documentElement.classList.add('js-enabled');
+  </script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Accessible skip link -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Tactile film grain overlay (non-interactive) -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Custom precision cursor (desktop fine-pointer only) -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true">
+    <span class="cursor-label"></span>
+  </div>
+
+  <!-- 1. EDITORIAL HEADER + HERO MASTHEAD -->
+  <header class="hero" id="hero" aria-label="Introduction">
+    <!-- Fixed Editorial Top Bar -->
+    <div class="site-header" id="site-header">
+      <div class="scroll-progress" aria-hidden="true">
+        <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+      </div>
+      <div class="header-inner">
+        <a href="#hero" class="brand-mark" aria-label="Beyond the Code — Saranya Home">
+          <span class="brand-badge" aria-hidden="true">S</span>
+          <span class="brand-text">
+            <span class="brand-top">Beyond the Code</span>
+            <span class="brand-sub">Saranya &middot; IT</span>
+          </span>
+        </a>
+
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <ul class="nav-list" id="desktop-nav-list">
+            <li class="nav-indicator" aria-hidden="true"></li>
+            <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+            <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+            <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+            <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <span class="status-pill" aria-label="Current availability status">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Alliance Univ.</span>
+          </span>
+
+          <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-menu"
+            aria-label="Open navigation menu">
+            <span class="menu-toggle-text">Menu</span>
+            <span class="menu-toggle-lines" aria-hidden="true">
+              <span></span>
+              <span></span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Creative Animated Geometric Background Elements -->
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-grid"></div>
+      <div class="hero-glow hero-glow-lime" data-parallax="0.035"></div>
+      <div class="hero-glow hero-glow-charcoal" data-parallax="-0.025"></div>
+      <svg class="hero-orbital hero-orbital-one" viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="300" cy="300" r="248" stroke="#D5FF55" stroke-opacity="0.22" stroke-width="1"
+          stroke-dasharray="6 10" />
+        <circle cx="300" cy="300" r="196" stroke="#F3F0E7" stroke-opacity="0.16" stroke-width="1" />
+        <line x1="300" y1="20" x2="300" y2="580" stroke="#F3F0E7" stroke-opacity="0.08" stroke-width="1" />
+        <line x1="20" y1="300" x2="580" y2="300" stroke="#F3F0E7" stroke-opacity="0.08" stroke-width="1" />
+        <circle cx="548" cy="300" r="6" fill="#D5FF55" />
+        <circle cx="300" cy="104" r="4" fill="#F3F0E7" />
+      </svg>
+      <svg class="hero-star" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M60 4L67.8 52.2L116 60L67.8 67.8L60 116L52.2 67.8L4 60L52.2 52.2L60 4Z" stroke="#D5FF55"
+          stroke-width="1.5" fill="rgba(213, 255, 85, 0.08)" />
+      </svg>
+      <div class="hero-beam"></div>
+      <span class="coord-mark coord-tl">+ 12.9716&deg; N</span>
+      <span class="coord-mark coord-tr">ED. 2026 // 01</span>
+    </div>
+
+    <div class="hero-content container">
+      <div class="hero-top-meta reveal-up">
+        <span class="meta-tag">
+          <span class="meta-square" aria-hidden="true"></span>
+          Workora Labs &mdash; Personal Profile
+        </span>
+        <span class="meta-divider" aria-hidden="true"></span>
+        <span class="meta-place">Alliance University &middot; Information Technology</span>
+      </div>
+
+      <div class="hero-title-wrap">
+        <p class="hero-kicker reveal-up delay-80">
+          <span class="serif-italic">Beyond the Code</span>
+          <span class="kicker-rule" aria-hidden="true"></span>
+          <span class="kicker-code">PORTFOLIO &rsquo;26</span>
+        </p>
+
+        <h1 class="hero-wordmark" aria-label="Saranya">
+          <span class="hero-wordmark-echo" aria-hidden="true">SARANYA</span>
+          <span class="hero-letters" aria-hidden="true">
+            <span class="letter">S</span>
+            <span class="letter">A</span>
+            <span class="letter">R</span>
+            <span class="letter">A</span>
+            <span class="letter">N</span>
+            <span class="letter">Y</span>
+            <span class="letter">A</span>
+          </span>
+        </h1>
+      </div>
+
+      <div class="hero-bottom-grid reveal-up delay-240">
+        <div class="hero-role-block">
+          <p class="hero-roles">
+            <span>IT STUDENT</span>
+            <span class="role-slash" aria-hidden="true">/</span>
+            <span>DEVELOPER</span>
+            <span class="role-slash" aria-hidden="true">/</span>
+            <span>CLOUD ENTHUSIAST</span>
+          </p>
+          <p class="hero-summary">
+            Crafting resilient web experiences, thoughtful software systems, and cloud-ready foundations with
+            editorial precision and curiosity.
+          </p>
+        </div>
+
+        <div class="hero-cta-group">
+          <a href="#projects" class="btn btn-primary" data-cursor="Explore">
+            <span>Explore Projects</span>
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2"
+                stroke-linecap="square" />
+            </svg>
+          </a>
+          <a href="#contact" class="btn btn-outline-light" data-cursor="Connect">
+            <span>Contact Me</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Kinetic Editorial Ticker -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <div class="ticker-group">
+          <span>Beyond the Code</span><span class="ticker-sep">&diams;</span>
+          <span>Information Technology</span><span class="ticker-sep">&diams;</span>
+          <span>Alliance University</span><span class="ticker-sep">&diams;</span>
+          <span>Web Development</span><span class="ticker-sep">&diams;</span>
+          <span>Software Engineering</span><span class="ticker-sep">&diams;</span>
+          <span>Cloud Computing</span><span class="ticker-sep">&diams;</span>
+        </div>
+        <div class="ticker-group">
+          <span>Beyond the Code</span><span class="ticker-sep">&diams;</span>
+          <span>Information Technology</span><span class="ticker-sep">&diams;</span>
+          <span>Alliance University</span><span class="ticker-sep">&diams;</span>
+          <span>Web Development</span><span class="ticker-sep">&diams;</span>
+          <span>Software Engineering</span><span class="ticker-sep">&diams;</span>
+          <span>Cloud Computing</span><span class="ticker-sep">&diams;</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Fullscreen Mobile Navigation Drawer (uses region role so page keeps exactly one <nav>) -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true" hidden>
+    <div class="mobile-menu-inner">
+      <div class="mobile-menu-meta">
+        <span>BEYOND THE CODE &mdash; INDEX</span>
+        <span>01 / 04</span>
+      </div>
+      <div role="region" aria-label="Mobile navigation">
+        <ul class="mobile-nav-list">
+          <li>
+            <a href="#about" class="mobile-nav-link">
+              <span class="mobile-nav-num">01</span>
+              <span class="mobile-nav-title">About <em>Me</em></span>
+            </a>
+          </li>
+          <li>
+            <a href="#skills" class="mobile-nav-link">
+              <span class="mobile-nav-num">02</span>
+              <span class="mobile-nav-title">Skills &amp; <em>Stack</em></span>
+            </a>
+          </li>
+          <li>
+            <a href="#projects" class="mobile-nav-link">
+              <span class="mobile-nav-num">03</span>
+              <span class="mobile-nav-title">Selected <em>Projects</em></span>
+            </a>
+          </li>
+          <li>
+            <a href="#contact" class="mobile-nav-link">
+              <span class="mobile-nav-num">04</span>
+              <span class="mobile-nav-title">Get in <em>Touch</em></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="mobile-menu-footer">
+        <p>IT Student &middot; Developer &middot; Cloud Enthusiast</p>
+        <p class="mobile-menu-sub">Alliance University &middot; Bengaluru</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    <!-- 2. ABOUT ME SECTION -->
+    <section class="section about-section" id="about" aria-labelledby="about-heading">
+      <h2 class="display-heading section-heading section-heading-about reveal-up delay-80" id="about-heading">
+        Building software with <em class="serif-accent">clarity</em>, curiosity &amp; craft.
+      </h2>
+
+      <div class="container">
+        <div class="about-grid">
+          <!-- Asymmetric Visual Plate -->
+          <figure class="about-plate reveal-up delay-80" data-cursor="Profile">
+            <div class="plate-frame">
+              <span class="reg-mark reg-tl" aria-hidden="true">+</span>
+              <span class="reg-mark reg-tr" aria-hidden="true">+</span>
+              <img src="assets/about-visual.jpg"
+                alt="Editorial architectural still life depicting a deep forest green monolith beside a smoked-glass prism refracting acid lime light across a warm cream plinth"
+                class="plate-image" width="864" height="1152" loading="lazy" />
+              <span class="plate-stamp" aria-hidden="true">IT &bull; AU</span>
+            </div>
+            <figcaption class="plate-caption">
+              <span class="caption-tag">FIG. 01</span>
+              <span class="caption-text">Structure, light &amp; clarity &mdash; Beyond the Code</span>
+            </figcaption>
+          </figure>
+
+          <!-- Editorial Copy & Metadata -->
+          <div class="about-editorial">
+            <div class="about-copy reveal-up delay-160">
+              <p class="drop-cap">
+                I am Saranya, an Information Technology student at <strong>Alliance University</strong> focused on
+                turning complex technical problems into intuitive, dependable digital experiences. Whether sketching a
+                responsive interface or tracing the logic behind a scalable backend, I believe great engineering
+                balances precision with simplicity.
+              </p>
+              <p>
+                My academic journey centers around three interconnected disciplines: <strong>web development</strong>,
+                <strong>software engineering</strong>, and <strong>cloud computing</strong>. I enjoy moving from clean
+                semantic markup and expressive CSS to structured problem-solving in Java and Python&mdash;always looking
+                for how modern cloud architectures help ideas grow reliably beyond the local machine.
+              </p>
+            </div>
+
+            <blockquote class="editorial-quote reveal-up delay-230">
+              &ldquo;Code is the medium, not the destination. What matters is the clarity, accessibility, and usefulness
+              it leaves behind.&rdquo;
+            </blockquote>
+
+            <dl class="dossier-grid reveal-up delay-280">
+              <div class="dossier-item">
+                <dt>Institution</dt>
+                <dd>Alliance University</dd>
+              </div>
+              <div class="dossier-item">
+                <dt>Discipline</dt>
+                <dd>Information Technology</dd>
+              </div>
+              <div class="dossier-item">
+                <dt>Core Interests</dt>
+                <dd>Web Dev &middot; Software Eng &middot; Cloud</dd>
+              </div>
+              <div class="dossier-item">
+                <dt>Mindset</dt>
+                <dd>Clean Architecture &amp; Learning</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SKILLS SECTION -->
+    <section class="section skills-section" id="skills" aria-labelledby="skills-heading">
+      <h2 class="display-heading heading-light section-heading section-heading-skills reveal-up delay-80"
+        id="skills-heading">
+        Technical <em class="serif-accent lime-text">Stack</em>
+      </h2>
+
+      <div class="container">
+        <div class="skills-toolbar reveal-up delay-140">
+          <div class="skill-filters" role="group" aria-label="Filter skills by category">
+            <button type="button" class="filter-chip is-active" data-filter="all" aria-pressed="true">All (6)</button>
+            <button type="button" class="filter-chip" data-filter="frontend" aria-pressed="false">Frontend</button>
+            <button type="button" class="filter-chip" data-filter="programming" aria-pressed="false">Languages</button>
+            <button type="button" class="filter-chip" data-filter="cloud" aria-pressed="false">Cloud</button>
+          </div>
+        </div>
+
+        <div class="skills-layout">
+          <!-- Interactive Skill List -->
+          <ul class="skills skills-grid" aria-label="Interactive skill cards">
+            <li class="skill-item reveal-up">
+              <button type="button" class="skill-card is-selected" data-skill="html" data-category="frontend"
+                aria-pressed="true" aria-controls="skill-dossier" data-cursor="Inspect">
+                <div class="skill-card-top">
+                  <span class="skill-index">01</span>
+                  <span class="skill-badge">Frontend</span>
+                </div>
+                <div class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 32 32" fill="none">
+                    <path d="M5 4L7 25L16 28L25 25L27 4H5Z" stroke="currentColor" stroke-width="2" />
+                    <path d="M11 11H21L20.5 16H11.5L12 20.5L16 21.8L20 20.5L20.2 18" stroke="currentColor"
+                      stroke-width="1.8" />
+                  </svg>
+                </div>
+                <div class="skill-card-bottom">
+                  <h3 class="skill-name">HTML</h3>
+                  <p class="skill-short">Semantic architecture &amp; web accessibility</p>
+                  <div class="skill-meter" aria-hidden="true">
+                    <span class="meter-html"></span>
+                  </div>
+                </div>
+              </button>
+            </li>
+
+            <li class="skill-item reveal-up delay-50">
+              <button type="button" class="skill-card" data-skill="css" data-category="frontend" aria-pressed="false"
+                aria-controls="skill-dossier" data-cursor="Inspect">
+                <div class="skill-card-top">
+                  <span class="skill-index">02</span>
+                  <span class="skill-badge">Frontend</span>
+                </div>
+                <div class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 32 32" fill="none">
+                    <rect x="4" y="5" width="11" height="10" stroke="currentColor" stroke-width="2" />
+                    <rect x="17" y="5" width="11" height="22" stroke="currentColor" stroke-width="2" />
+                    <rect x="4" y="17" width="11" height="10" fill="currentColor" fill-opacity="0.2"
+                      stroke="currentColor" stroke-width="2" />
+                  </svg>
+                </div>
+                <div class="skill-card-bottom">
+                  <h3 class="skill-name">CSS</h3>
+                  <p class="skill-short">Editorial layouts, fluid grids &amp; motion</p>
+                  <div class="skill-meter" aria-hidden="true">
+                    <span class="meter-css"></span>
+                  </div>
+                </div>
+              </button>
+            </li>
+
+            <li class="skill-item reveal-up delay-100">
+              <button type="button" class="skill-card" data-skill="javascript" data-category="frontend"
+                aria-pressed="false" aria-controls="skill-dossier" data-cursor="Inspect">
+                <div class="skill-card-top">
+                  <span class="skill-index">03</span>
+                  <span class="skill-badge">Frontend</span>
+                </div>
+                <div class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 32 32" fill="none">
+                    <path d="M12 7L5 16L12 25" stroke="currentColor" stroke-width="2" />
+                    <path d="M20 7L27 16L20 25" stroke="currentColor" stroke-width="2" />
+                    <line x1="18" y1="6" x2="14" y2="26" stroke="currentColor" stroke-width="1.8" />
+                  </svg>
+                </div>
+                <div class="skill-card-bottom">
+                  <h3 class="skill-name">JavaScript</h3>
+                  <p class="skill-short">Interactivity, DOM state &amp; client logic</p>
+                  <div class="skill-meter" aria-hidden="true">
+                    <span class="meter-js"></span>
+                  </div>
+                </div>
+              </button>
+            </li>
+
+            <li class="skill-item reveal-up delay-150">
+              <button type="button" class="skill-card" data-skill="java" data-category="programming"
+                aria-pressed="false" aria-controls="skill-dossier" data-cursor="Inspect">
+                <div class="skill-card-top">
+                  <span class="skill-index">04</span>
+                  <span class="skill-badge">Language</span>
+                </div>
+                <div class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 32 32" fill="none">
+                    <rect x="6" y="13" width="16" height="12" stroke="currentColor" stroke-width="2" />
+                    <path d="M22 15H25C26.6569 15 28 16.3431 28 18C28 19.6569 26.6569 21 25 21H22" stroke="currentColor"
+                      stroke-width="2" />
+                    <path d="M10 9C10 7 12 7 12 5M16 9C16 7 18 7 18 5" stroke="currentColor" stroke-width="1.8" />
+                    <line x1="4" y1="28" x2="25" y2="28" stroke="currentColor" stroke-width="2" />
+                  </svg>
+                </div>
+                <div class="skill-card-bottom">
+                  <h3 class="skill-name">Java</h3>
+                  <p class="skill-short">Object-oriented design &amp; core algorithms</p>
+                  <div class="skill-meter" aria-hidden="true">
+                    <span class="meter-java"></span>
+                  </div>
+                </div>
+              </button>
+            </li>
+
+            <li class="skill-item reveal-up delay-200">
+              <button type="button" class="skill-card" data-skill="python" data-category="programming"
+                aria-pressed="false" aria-controls="skill-dossier" data-cursor="Inspect">
+                <div class="skill-card-top">
+                  <span class="skill-index">05</span>
+                  <span class="skill-badge">Language</span>
+                </div>
+                <div class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 32 32" fill="none">
+                    <rect x="6" y="5" width="13" height="12" rx="3" stroke="currentColor" stroke-width="2" />
+                    <rect x="13" y="15" width="13" height="12" rx="3" stroke="currentColor" stroke-width="2" />
+                    <circle cx="11" cy="10" r="1.5" fill="currentColor" />
+                    <circle cx="21" cy="22" r="1.5" fill="currentColor" />
+                  </svg>
+                </div>
+                <div class="skill-card-bottom">
+                  <h3 class="skill-name">Python</h3>
+                  <p class="skill-short">Problem solving, scripting &amp; AI prototypes</p>
+                  <div class="skill-meter" aria-hidden="true">
+                    <span class="meter-python"></span>
+                  </div>
+                </div>
+              </button>
+            </li>
+
+            <li class="skill-item reveal-up delay-250">
+              <button type="button" class="skill-card" data-skill="cloud" data-category="cloud" aria-pressed="false"
+                aria-controls="skill-dossier" data-cursor="Inspect">
+                <div class="skill-card-top">
+                  <span class="skill-index">06</span>
+                  <span class="skill-badge">Cloud</span>
+                </div>
+                <div class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 32 32" fill="none">
+                    <path
+                      d="M9 24H23C26.3137 24 29 21.3137 29 18C29 14.9562 26.7336 12.4414 23.7945 12.0545C22.8473 7.98883 19.205 5 14.8571 5C9.81174 5 5.71429 9.09745 5.71429 14.1429C5.71429 14.3775 5.72318 14.61 5.74067 14.84C4.12979 15.6579 3 17.3266 3 19.25C3 21.8734 5.68629 24 9 24Z"
+                      stroke="currentColor" stroke-width="2" />
+                    <circle cx="16" cy="17" r="2.2" fill="currentColor" />
+                  </svg>
+                </div>
+                <div class="skill-card-bottom">
+                  <h3 class="skill-name">Cloud Computing</h3>
+                  <p class="skill-short">Scalable services, deployment &amp; fundamentals</p>
+                  <div class="skill-meter" aria-hidden="true">
+                    <span class="meter-cloud"></span>
+                  </div>
+                </div>
+              </button>
+            </li>
+          </ul>
+
+          <!-- Dynamic Skill Dossier Panel -->
+          <aside class="skill-dossier reveal-up delay-160" id="skill-dossier" aria-live="polite">
+            <div class="dossier-head">
+              <span class="dossier-kicker" id="dossier-index">SKILL 01 / 06</span>
+              <span class="dossier-pill" id="dossier-category">Frontend</span>
+            </div>
+            <h3 class="dossier-title" id="dossier-title">HTML</h3>
+            <p class="dossier-desc" id="dossier-desc">
+              Building accessible, well-structured document foundations using semantic HTML5 landmarks, clean heading
+              hierarchies, and screen-reader-friendly controls.
+            </p>
+            <div class="dossier-block">
+              <span class="dossier-label">Key Focus Areas</span>
+              <ul class="dossier-chips" id="dossier-chips">
+                <li>Semantic Elements</li>
+                <li>Accessibility (ARIA)</li>
+                <li>Structured Forms</li>
+                <li>SEO Basics</li>
+              </ul>
+            </div>
+            <div class="dossier-block dossier-projects">
+              <span class="dossier-label">Applied Across</span>
+              <p class="dossier-project-note" id="dossier-projects">
+                Smart Placement Preparation Portal, Smart Campus Navigation &amp; WeatherWise
+              </p>
+            </div>
+            <div class="dossier-hint">Select any skill tile to explore how I use it.</div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SELECTED PROJECTS SECTION -->
+    <section class="section projects-section" id="projects" aria-labelledby="projects-heading">
+      <h2 class="display-heading section-heading section-heading-projects reveal-up delay-80" id="projects-heading">
+        Featured <em class="serif-accent">Projects</em>
+      </h2>
+
+      <div class="container">
+        <p class="projects-lead reveal-up delay-140">
+          Four distinct explorations bridging accessibility, campus utility, career readiness, and environmental
+          clarity. Each presented as an editorial case note.
+        </p>
+
+        <div class="projects projects-showcase">
+          <!-- PROJECT 01: Full-width Dark Asymmetric Feature Banner -->
+          <article class="project-card project-one reveal-up" data-project="sign-language" data-cursor="View Notes">
+            <div class="project-one-media">
+              <div class="media-frame">
+                <img src="assets/project-sign-language.jpg"
+                  alt="Sculptural warm cream geometric hand reaching upward surrounded by fine glowing acid lime motion-tracking arcs on a deep forest green backdrop"
+                  width="1344" height="756" loading="lazy" />
+                <span class="media-badge">AI &middot; Accessibility</span>
+              </div>
+            </div>
+            <div class="project-one-body">
+              <div class="project-meta-row">
+                <span class="project-num">01</span>
+                <span class="project-status">Prototype Study</span>
+              </div>
+              <h3 class="project-title">AI Sign Language Translator</h3>
+              <p class="project-desc">
+                An assistive computer-vision concept designed to recognize hand gestures in real time and translate sign
+                language into readable text&mdash;narrowing communication gaps through inclusive technology.
+              </p>
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>Python</li>
+                <li>Computer Vision</li>
+                <li>AI / ML</li>
+                <li>Accessibility</li>
+              </ul>
+              <a href="#project-modal" class="project-action" data-open-modal="sign-language">
+                <span>View Case Notes</span>
+                <span class="action-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- PROJECT 02: Tall Editorial Split Poster (Warm Cream + Brutalist Frame, Left-Offset) -->
+          <article class="project-card project-two reveal-up" data-project="placement" data-cursor="View Notes">
+            <div class="project-two-media">
+              <img src="assets/project-placement.jpg"
+                alt="Ascending minimalist warm cream architectural staircase inside a dark charcoal frame leading toward a luminous acid lime metallic cube"
+                width="864" height="1152" loading="lazy" />
+            </div>
+            <div class="project-two-body">
+              <div class="project-meta-row">
+                <span class="project-num">02</span>
+                <span class="project-status">Web Platform</span>
+              </div>
+              <h3 class="project-title serif-title">Smart Placement Preparation Portal</h3>
+              <p class="project-desc">
+                A structured student portal unifying aptitude drills, technical interview roadmaps, and progress
+                checklists so campus placement prep feels focused rather than scattered.
+              </p>
+              <ul class="tag-list tag-list-light" aria-label="Technologies used">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Java</li>
+              </ul>
+              <a href="#project-modal" class="project-action project-action-dark" data-open-modal="placement">
+                <span>View Case Notes</span>
+                <span class="action-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- PROJECT 03: High-Voltage Acid Lime Blueprint Spread (Full Width) -->
+          <article class="project-card project-three reveal-up" data-project="campus" data-cursor="View Notes">
+            <div class="project-three-header">
+              <div class="project-three-intro">
+                <div class="project-meta-row">
+                  <span class="project-num">03</span>
+                  <span class="project-status status-dark">Campus Tech</span>
+                </div>
+                <h3 class="project-title">Smart Campus Navigation</h3>
+              </div>
+              <div class="project-three-detail">
+                <p class="project-desc">
+                  An interactive wayfinding experience built to help students and visitors navigate university blocks,
+                  labs, auditoriums, and amenities with effortless route clarity.
+                </p>
+                <div class="project-three-bar">
+                  <ul class="tag-list tag-list-lime" aria-label="Technologies used">
+                    <li>JavaScript</li>
+                    <li>Wayfinding UX</li>
+                    <li>HTML / CSS</li>
+                    <li>Interactive Maps</li>
+                  </ul>
+                  <a href="#project-modal" class="project-action project-action-dark" data-open-modal="campus">
+                    <span>View Case Notes</span>
+                    <span class="action-arrow" aria-hidden="true">&rarr;</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="project-three-media">
+              <span class="blueprint-coord bp-left" aria-hidden="true">BLD. A &mdash; D</span>
+              <span class="blueprint-coord bp-right" aria-hidden="true">SCALE 1:250</span>
+              <img src="assets/project-campus.jpg"
+                alt="Isometric architectural model of minimalist cream university pavilions on a deep forest green base connected by a glowing acid lime navigation path"
+                width="1344" height="756" loading="lazy" />
+            </div>
+          </article>
+
+          <!-- PROJECT 04: Dark Charcoal Gallery Monolith (Right-Offset Asymmetric Spread) -->
+          <article class="project-card project-four reveal-up" data-project="weatherwise" data-cursor="View Notes">
+            <div class="project-four-body">
+              <div class="project-meta-row">
+                <span class="project-num lime-text">04</span>
+                <span class="project-status status-outline">Utility App</span>
+              </div>
+              <h3 class="project-title serif-title">WeatherWise</h3>
+              <p class="project-desc">
+                A crisp, distraction-free weather interface prioritizing atmospheric clarity&mdash;presenting live
+                conditions, forecasts, and practical advisories in a balanced editorial layout.
+              </p>
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Cloud APIs</li>
+              </ul>
+              <a href="#project-modal" class="project-action" data-open-modal="weatherwise">
+                <span>View Case Notes</span>
+                <span class="action-arrow" aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+            <div class="project-four-media">
+              <img src="assets/project-weatherwise.jpg"
+                alt="Frosted glass sphere containing soft mist suspended over calm dark charcoal water with a sharp acid lime horizon light beam"
+                width="1024" height="1024" loading="lazy" />
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CONTACT SECTION -->
+    <section class="section contact-section" id="contact" aria-labelledby="contact-heading">
+      <h2 class="contact-display section-heading section-heading-contact reveal-up delay-80" id="contact-heading">
+        Let&rsquo;s build something <em class="serif-accent lime-text">meaningful</em> together.
+      </h2>
+
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-editorial reveal-up delay-80">
+            <p class="contact-lead">
+              Open to academic collaborations, frontend and software engineering internships, cloud learning projects,
+              and thoughtful conversations about technology and design.
+            </p>
+
+            <div class="contact-channels">
+              <div class="channel-card">
+                <div class="channel-meta">
+                  <span class="channel-label">Direct Email</span>
+                  <a href="mailto:saranya20068@gmail.com" class="channel-value channel-link"
+                    id="email-placeholder">saranya20068@gmail.com</a>
+                </div>
+                <button type="button" class="channel-btn" id="copy-email-btn"
+                  aria-label="Copy email address to clipboard">
+                  Copy
+                </button>
+              </div>
+
+              <div class="channel-card channel-linkedin">
+                <div class="channel-meta">
+                  <span class="channel-label">LinkedIn Profile</span>
+                  <span class="channel-value">Connect with Saranya</span>
+                </div>
+                <a href="https://www.linkedin.com/in/saranya-n-702706329" class="channel-btn channel-btn-link"
+                  id="linkedin-link" target="_blank" rel="noopener">
+                  LinkedIn &#8599;
+                </a>
+              </div>
+
+              <div class="channel-card">
+                <div class="channel-meta">
+                  <span class="channel-label">Portfolio Archive</span>
+                  <span class="channel-value">Review selected case notes</span>
+                </div>
+                <a href="#projects" class="channel-btn channel-btn-link">
+                  Projects &#8599;
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-note">
+              <span class="note-dot" aria-hidden="true"></span>
+              <span>Workora Labs Profile &middot; Alliance University, Information Technology.</span>
+            </div>
+          </div>
+
+          <!-- Cream Neo-Brutalist Inquiry Form -->
+          <div class="contact-form-card reveal-up delay-160">
+            <div class="form-card-head">
+              <span class="form-card-tag">Direct Note</span>
+              <span class="form-card-index">MSG &mdash; 04</span>
+            </div>
+            <form id="contact-form" novalidate>
+              <div class="field-group">
+                <label for="sender-name">Your Name</label>
+                <input type="text" id="sender-name" name="name" autocomplete="name" placeholder="e.g., Alex Morgan"
+                  required />
+                <span class="field-error" id="error-name" role="alert"></span>
+              </div>
+
+              <div class="field-group">
+                <label for="sender-email">Email Address</label>
+                <input type="email" id="sender-email" name="email" autocomplete="email" placeholder="name@example.com"
+                  required />
+                <span class="field-error" id="error-email" role="alert"></span>
+              </div>
+
+              <div class="field-group">
+                <label for="sender-topic">Topic</label>
+                <select id="sender-topic" name="topic">
+                  <option value="Collaboration">Project Collaboration</option>
+                  <option value="Internship">Internship / Opportunity</option>
+                  <option value="Feedback">Portfolio Feedback</option>
+                  <option value="General">Say Hello</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label for="sender-message">Message</label>
+                <textarea id="sender-message" name="message" rows="4"
+                  placeholder="Tell me about your idea, role, or project..." required></textarea>
+                <span class="field-error" id="error-message" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn-submit" data-cursor="Send">
+                <span>Send Message</span>
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 19L19 5M19 5H8M19 5V16" stroke="currentColor" stroke-width="2" stroke-linecap="square" />
+                </svg>
+              </button>
+
+              <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Editorial Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-title">BEYOND THE CODE &mdash; SARANYA</span>
+        <span class="footer-sub">Information Technology &middot; Alliance University</span>
+      </div>
+      <div class="footer-meta">
+        <span>&copy; <span id="current-year">2026</span> Saranya</span>
+        <a href="#hero" class="back-to-top" aria-label="Scroll back to top">
+          <span>Back to Top</span>
+          <span aria-hidden="true">&uarr;</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Project Case Notes Modal -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-panel" tabindex="-1">
+      <div class="modal-header">
+        <div class="modal-header-meta">
+          <span class="modal-num" id="modal-num">01</span>
+          <span class="modal-category" id="modal-category">AI &middot; Accessibility</span>
+        </div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close case notes">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-image-wrap">
+          <img id="modal-image" src="assets/project-sign-language.jpg" width="1344" height="756" alt="" />
+        </div>
+        <div class="modal-content">
+          <h3 class="modal-title" id="modal-title">AI Sign Language Translator</h3>
+          <p class="modal-summary" id="modal-summary"></p>
+
+          <div class="modal-section">
+            <h4>Core Approach</h4>
+            <ul class="modal-highlights" id="modal-highlights"></ul>
+          </div>
+
+          <div class="modal-section">
+            <h4>Technology Tags</h4>
+            <ul class="tag-list tag-list-light" id="modal-tags"></ul>
+          </div>
+
+          <p class="modal-honest-note">
+            No external URL is attached yet &mdash; this card documents the project scope and design direction inside
+            the portfolio.
+          </p>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="modal-nav-btn" id="modal-prev">&larr; Previous Project</button>
+        <button type="button" class="modal-nav-btn" id="modal-next">Next Project &rarr;</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js" defer></script>
+</body>
+
+</html>
